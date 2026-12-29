@@ -12,7 +12,7 @@ This project builds on [Part 1](https://github.com/umar-ramadan/diabetes-30day-r
 - **Tools:** Python (`pandas`, `NumPy`, `Matplotlib`, `Statsmodels`) in Jupyter Notebook
 - **Data Source:** [UCI Machine Learning Repository — Diabetes 130-US Hospitals (1999–2008)](https://archive.ics.uci.edu/dataset/296/diabetes+130-us+hospitals+for+years+1999-2008)
 
-<img width="700" alt="Previous admissions before and after adjustment" src="part2_inpatient_before_after.png" />
+<img width="1021" height="551" alt="part2_inpatient_before_after" src="https://github.com/user-attachments/assets/a781d41b-8052-4d47-b685-a791cafd6e03" />
 
 ## Business Problem
 Factors linked to 30-day readmission often overlap. A patient with many previous admissions may also have more emergency visits and diagnoses. Looking at one factor at a time cannot show which of them still matter once the others are considered.
@@ -41,8 +41,7 @@ All three apply to factors that were significant in Part 1.
 - **Not supported (9):** `number of medications`, `length of stay`, `outpatient visits`, `max glucose serum result`, `lab procedures`, `change in diabetes medication`, `number of procedures`, `race` and `admission type`.
 - **Not significant in either part (7):** `gender`, `repaglinide`, `glipizide`, `pioglitazone`, `glimepiride`, `rosiglitazone` and `glyburide`.
 
-<img width="700" alt="Highest adjusted odds ratios" src="part2_adjusted_odds_ranking.png" />
-
+<img width="1381" height="819" alt="part2_adjusted_odds_ranking" src="https://github.com/user-attachments/assets/694fb9ad-4c76-4862-8bd7-dfae58d8605d" />
 *Note: only significant factors and categories with at least 100 encounters and a 95% CI excluding 1 are ranked. Each OR uses its own reference group, so comparisons across factors are a guide only.*
 
 ## Project Files
